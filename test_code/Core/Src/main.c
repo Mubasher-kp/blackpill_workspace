@@ -15,6 +15,9 @@
   *
   ******************************************************************************
   */
+
+// modified by Mubasher
+
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
@@ -79,6 +82,8 @@ void StartTask03(void *argument);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+
+// this is modified code with added comments
 
 /* USER CODE END 0 */
 
